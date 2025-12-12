@@ -1,0 +1,362 @@
+.details-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  min-height: calc(100vh - 80px);
+}
+
+.btn-back {
+  background: #f0f0f0;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+  transition: all 0.3s;
+}
+
+.btn-back:hover {
+  background: #e0e0e0;
+}
+
+.details-header {
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.bicycle-info h1 {
+  margin: 0 0 10px 0;
+  color: #333;
+  font-size: 32px;
+}
+
+.bicycle-id {
+  margin: 5px 0;
+  color: #888;
+  font-size: 14px;
+}
+
+.bicycle-date {
+  margin: 5px 0;
+  color: #aaa;
+  font-size: 14px;
+}
+
+.bicycle-status {
+  margin-top: 20px;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: white;
+}
+
+.status-badge.status-in\ progress {
+  background: linear-gradient(135deg, #ff9800, #f57c00);
+}
+
+.status-badge.status-done {
+  background: linear-gradient(135deg, #4caf50, #388e3c);
+}
+
+.progress-section h3 {
+  margin: 0 0 15px 0;
+  color: #333;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  transition: width 0.3s ease;
+}
+
+.progress-text {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+}
+
+/* Sub-Items Section */
+.sub-items-section {
+  margin-bottom: 40px;
+}
+
+.sub-items-section h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.sub-items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.sub-item-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: all 0.3s;
+}
+
+.sub-item-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.sub-item-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sub-item-header h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.stage-badge {
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.3);
+  color: white;
+}
+
+.sub-item-body {
+  padding: 20px;
+}
+
+.item-detail {
+  margin-bottom: 15px;
+}
+
+.item-detail label {
+  display: block;
+  color: #666;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.quantity-display {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.quantity-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #667eea;
+}
+
+.btn-edit {
+  background: #f0f0f0;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  color: #666;
+  transition: all 0.2s;
+}
+
+.btn-edit:hover {
+  background: #e0e0e0;
+}
+
+.quantity-edit {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.quantity-edit input {
+  width: 60px;
+  padding: 6px;
+  border: 2px solid #e0e0e0;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.btn-save,
+.btn-cancel {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.btn-save {
+  background: #4caf50;
+  color: white;
+}
+
+.btn-save:hover {
+  background: #388e3c;
+}
+
+.btn-cancel {
+  background: #f0f0f0;
+  color: #666;
+}
+
+.btn-cancel:hover {
+  background: #e0e0e0;
+}
+
+.stage-text {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.sub-item-footer {
+  padding: 15px 20px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.btn-next-stage {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.btn-next-stage:hover:not(.disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn-next-stage.disabled {
+  background: #4caf50;
+  opacity: 0.8;
+  cursor: not-allowed;
+}
+
+/* Workflow Guide */
+.workflow-guide {
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.workflow-guide h3 {
+  margin: 0 0 20px 0;
+  color: #333;
+}
+
+.stages-timeline {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.stage-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  flex: 1;
+  min-width: 150px;
+}
+
+.stage-dot {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.stage-info h4 {
+  margin: 0 0 5px 0;
+  color: #333;
+  font-size: 14px;
+}
+
+.stage-info p {
+  margin: 0;
+  color: #999;
+  font-size: 12px;
+}
+
+.stage-arrow {
+  font-size: 24px;
+  color: #ddd;
+  flex-shrink: 0;
+}
+
+.error-message {
+  background: #ffebee;
+  color: #c33;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .details-header {
+    grid-template-columns: 1fr;
+  }
+
+  .sub-items-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stages-timeline {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .stage-arrow {
+    transform: rotate(90deg);
+    margin: 5px 0;
+  }
+}
