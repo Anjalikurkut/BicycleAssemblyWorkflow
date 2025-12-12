@@ -1,0 +1,6 @@
+@BicycleAssemblyProject_HostAddress = http://localhost:5297
+
+GET {{BicycleAssemblyProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
